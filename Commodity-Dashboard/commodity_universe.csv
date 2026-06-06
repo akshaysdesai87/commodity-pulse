@@ -1,0 +1,23 @@
+basket,commodity,tier,cadence,primary_search_term,secondary_terms
+Energy,WTI crude,A,Daily (weekly Fri close),"crude oil","oil price; WTI"
+Energy,Brent crude,A,Daily (weekly Fri close),"Brent crude","oil price"
+Energy,Natural gas (Henry Hub),A,Daily (weekly Fri close),"natural gas","gas price"
+Energy,Thermal coal,C,Monthly (Pink Sheet),"coal price",
+Precious/Transition Metals,Gold,A,Daily (weekly Fri close),"gold price","gold"
+Precious/Transition Metals,Silver,A,Daily (weekly Fri close),"silver price",
+Precious/Transition Metals,Copper,A,Daily (weekly Fri close),"copper price",
+Precious/Transition Metals,Palladium,A,Daily (weekly Fri close),"palladium","palladium price"
+Precious/Transition Metals,Platinum,A,Daily (weekly Fri close),"platinum",
+Precious/Transition Metals,Nickel,A,Daily (weekly Fri close),"nickel price",
+Precious/Transition Metals,Lithium (proxy),D,Weekly proxy (1-week lag),"lithium","lithium battery"
+Agricultural Softs,Arabica coffee,A,Daily (weekly Fri close),"coffee price","arabica"
+Agricultural Softs,Robusta coffee,A,Daily (weekly Fri close),"robusta",
+Agricultural Softs,Cocoa,A,Daily (weekly Fri close),"cocoa","chocolate price"
+Agricultural Softs,Sugar,A,Daily (weekly Fri close),"sugar price",
+Agricultural Softs,Cotton,A,Daily (weekly Fri close),"cotton price",
+Agricultural Softs,Tea (Pink Sheet),C,Monthly (Pink Sheet),"tea price",
+Grains/Proteins,Wheat,A,Daily (weekly Fri close),"wheat price",
+Grains/Proteins,Corn,A,Daily (weekly Fri close),"corn price","maize"
+Grains/Proteins,Soybeans,A,Daily (weekly Fri close),"soybean","soy price"
+Grains/Proteins,Rice,B,Weekly (thin liquidity),"rice price",
+Grains/Proteins,Salmon (Pink Sheet),C,Monthly (Pink Sheet),"salmon price",

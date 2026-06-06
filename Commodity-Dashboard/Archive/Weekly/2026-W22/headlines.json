@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-05-29T09:18:38Z",
+  "source": "GDELT Doc 2.0 artlist (sort=hybridrel, maxrecords=5)",
+  "method": "§5 domain filters applied per axis",
+  "commodities": {
+    "Rice": {
+      "investor": [],
+      "consumer": [],
+      "errors": {
+        "investor": "HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5",
+        "consumer": "HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5; HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5"
+      },
+      "reason": "price |Z|=28.71"
+    }
+  }
+}
